@@ -1,2 +1,76 @@
-testing
-123
+For authentication, the following is used to verify *signed*
+commits and tags, as well as, for encrypting messages
+sent to my genuine email address:
+
+```
+uid: Adriano rsvp.github.com <rsvp@users.noreply.github.com>
+fingerprint: 1842 D8EA A144 D50B 3803  C386 A632 6182 F025 5254
+
+
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+Version: GnuPG v1
+
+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
+X+zV/rB2KvrQ7NDix60ZTWjbkw==
+=zuLK
+-----END PGP PUBLIC KEY BLOCK----- 
+
+```
+
+The above was duly registered at GitHub on 2017-07-19.
+
+This SSL page: https://github.com/rsvp/rsvp.github.com/wiki/PGP-public-key
+
+SSL shortcut: https://git.io/rsvpkey
+
+Secure Sockets Layer (SSL) is a standard security protocol for establishing
+an encrypted link between a server and a client -- typically a web server
+and a browser. SSL-protected "https" pages are more useful than PGP keyservers
+in distributing public keys if the domain is well-known and trustworthy.
+
+
